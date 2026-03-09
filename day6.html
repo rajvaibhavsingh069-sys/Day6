@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="day6.js"></script> -->
+
+</head>
+<body>
+    <h1 id="heading">Day 6 of learning js</h1>
+    <p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Dignissimos, ut quis modi magnam quo aperiam tenetur 
+        deleniti sunt aliquam blanditiis atque mollitia quasi
+         deserunt, soluta odit corporis, culpa beatae suscipit.</p>
+    <p id="paraid"><button id="buttonId" type="submit">Click</button></p>
+    <script>
+        const data = 10;
+        let x=document.querySelector("#heading")
+        const button= document.getElementById("buttonId")
+        const para= document.getElementById("paraid")
+
+        console.log(heading.innerText= "Raj")
+        x.style.color="red"
+
+        button.addEventListener("click", function (){
+            heading.style.color = "green"
+            document.body.style.backgroundColor = "black"
+            button.disabled = true;
+            paraid.innertext = "hello raj"
+        })
+
+    </script>
+    
+</body>
+</html>
